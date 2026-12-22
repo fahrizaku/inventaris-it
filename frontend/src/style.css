@@ -1,0 +1,13 @@
+@import 'tailwindcss';
+
+@layer base {
+  button:not(:disabled) { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--color-teal-700); outline-offset: 2px; }
+}
+
+@layer components {
+  .btn { @apply rounded-md bg-teal-700 px-4 py-2 text-sm font-medium text-white hover:bg-teal-800 disabled:opacity-50; }
+  .btn-plain { @apply rounded-md border border-stone-300 bg-white px-4 py-2 text-sm font-medium text-stone-700 hover:bg-stone-50 disabled:opacity-50; }
+  .input { @apply w-full rounded-md border border-stone-300 bg-white px-3 py-2 text-sm text-stone-900; }
+  .panel { @apply rounded-lg border border-stone-200 bg-white; }
+}
